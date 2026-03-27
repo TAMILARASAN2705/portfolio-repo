@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Portfolio</title>
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins', sans-serif;
+}
+
+body{
+    overflow-x: hidden;
+    background:#0f172a;
+    color:#fff;
+}
+
+/* NAVBAR */
+nav{
+    display:flex;
+    justify-content:space-between;
+    padding:20px 50px;
+    position:fixed;
+    width:100%;
+    background:#0f172a;
+}
+
+nav h1{
+    color:#38bdf8;
+}
+
+nav a{
+    color:#fff;
+    margin-left:20px;
+    text-decoration:none;
+}
+
+/* HERO */
+.hero{
+    display:flex;
+    align-items:center;
+    justify-content:space-around;
+    min-height:100vh;
+    padding:50px;
+}
+
+.hero img{
+    width:250px;
+    border-radius:100%;
+    height: auto;
+    border:4px solid #38bdf8;
+}
+
+.typing{
+    color:#10b6ee;
+    font-weight:bold;
+}
+
+/* SECTIONS */
+section{
+    padding:80px 50px;
+}
+
+h2{
+    margin-bottom:20px;
+    color:#38bdf8;
+}
+
+/* SKILLS */
+.skills span{
+    display:inline-block;
+    background:#1e293b;
+    padding:10px 15px;
+    margin:5px;
+    border-radius:20px;
+}
+.tools span{
+    display:inline-block;
+    background:#1e293b;
+    padding:10px 15px;
+    margin:5px;
+    border-radius:20px;
+}
+
+
+/* PROJECTS */
+.project{
+    background:#1e293b;
+    padding:20px;
+    margin:10px 0;
+    border-radius:10px;
+    transition:0.3s;
+}
+
+.project:hover{
+    transform:scale(1.05);
+}
+
+/* CONTACT */
+.contact a{
+    display:block;
+    margin:10px 0;
+    color:#38bdf8;
+}
+
+/* FOOTER */
+footer{
+    text-align:center;
+    padding:20px;
+    background:#020617;
+}
+
+/* ANIMATION */
+.fade{
+    opacity:0;
+    transform:translateY(20px);
+    transition:1s;
+}
+
+.show{
+    opacity:1;
+    transform:translateY(0);
+}
+.resume-btn{
+    display:inline-block;
+    margin-top:15px;
+    padding:12px 25px;
+    background:#38bdf8;
+    color:#000;
+    border-radius:5px;
+    text-decoration:none;
+    font-weight:bold;
+    font-size: 14px;
+    transition:0.3s;
+}
+
+.resume-btn:hover{
+    background:#0ea5e9;
+    color:#fff;
+}
+nav a:hover{
+    color:#38bdf8;
+}
+/* MOBILE RESPONSIVE */
+@media (max-width: 768px){
+
+    nav{
+        flex-direction: column;
+        align-items: center;
+        padding:15px;
+    }
+
+    nav div{
+        margin-top:10px;
+    }
+
+    nav a{
+        margin:10px;
+        display:inline-block;
+    }
+
+    .hero{
+        flex-direction: column;
+        text-align:center;
+        height:auto;
+        padding-top:120px;
+    }
+
+    .hero img{
+        width:180px;
+        margin-top:20px;
+    }
+
+    section{
+        padding:60px 20px;
+    }
+
+    .skills span,
+    .tools span{
+        display:inline-block;
+        margin:8px 5px;
+        font-size:14px;
+    }
+
+    .project{
+        padding:15px;
+    }
+
+    h2{
+        font-size:22px;
+    }
+
+    h3{
+        font-size:18px;
+    }
+
+    p{
+        font-size:14px;
+    }
+
+    .roo{
+        text-align:center;
+        margin-top:20px;
+    }
+}
+@media (max-width:768px){
+    .project:hover{
+        transform:none; /* avoid zoom glitch on mobile */
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav>
+    <h1>MyPortfolio</h1>
+    <div>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </div>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+    <div>
+        <h2>Hi, I'm Tamilarasan S 👋</h2>
+        <h3>I am a <span class="typing"></span></h3>
+        <p>Full Stack Developer | Fresher</p>
+        <br>
+        <a href="./Tamill.resume.pdf" download class="resume-btn">⬇ Download Resume</a>
+    </div>
+
+    <img src="./Tamil.jpg.jpeg" alt="Profile">
+</div>
+        <a href="www.linkedin.com/in/tamil-arasan-b4a63125a" target="_blank">🔗 LinkedIn</a>
+        <br><br>
+        <a href="GitHub link https://github.com/TAMILARASAN2705" target="_blank">💻 GitHub</a>
+        </div>
+</section>
+<!-- ABOUT -->
+<section id="about" class="fade">
+    <h2>About Me</h2>
+    <p>
+        I am a passionate Full Stack Developer from TJS Engineering College.
+        I have built projects like Hospital Management System and Portfolio websites.
+        I love building modern web applications.
+    </p>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="fade">
+    <h2>Skills</h2>
+    <div class="skills">
+        <span>HTML</span>
+        <span>CSS</span>
+        <span>JavaScript</span>
+        <span>Java</span>
+        <span>MySQL</span>
+        <span>Spring</span>
+        <span>SpringBoot</span>
+    </div>
+</section>
+<section id="tools" class="fade">
+    <h2>Tools</h2>
+    <div class="tools">
+    <span>Git</span>
+    <span>GitHub</span>
+    <span>VS code</span>
+    <span>Intellij IDEA</span>
+    </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="fade">
+    <h2>Projects</h2>
+
+    <div class="project">
+        <h3>Hospital Management System</h3>
+        <p>Built using Java, Spring Boot and MySQL.</p>
+        <a href="#"target="_blank">View Project</a>
+    </div>
+
+    <div class="project">
+        <h3>Portfolio Website</h3>
+        <p>Responsive personal portfolio with animations.</p>
+        <a href="#"target="_blank">View Project</a>
+    </div>
+
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="fade">
+    <h2>Contact</h2>
+    <div class="contact">
+        <a href="tel:7871379418">📞91+7871319418</a>
+        <a href="mailto:tamilarasaan.2529@gmail.com">📩tamilarasaan.2529@gmail.com</a>
+        <a href="www.linkedin.com/in/tamil-arasan-b4a63125a">🔗LinkedIn</a>
+
+</section>
+
+<footer>
+    <p>© 2026 Tamilarasan S | All Rights Reserved</p>
+</footer>
+
+<!-- SCRIPT -->
+<script>
+
+// Typing Effect
+const roles = ["Full Stack Developer", "Java Developer", "Web Developer"];
+let i=0, j=0, current="", isDeleting=false;
+
+function type(){
+    current = roles[i];
+
+    if(!isDeleting){
+        document.querySelector(".typing").textContent = current.substring(0,j++);
+        if(j>current.length){
+            isDeleting=true;
+            setTimeout(type,1000);
+            return;
+        }
+    }else{
+        document.querySelector(".typing").textContent = current.substring(0,j--);
+        if(j==0){
+            isDeleting=false;
+            i=(i+1)%roles.length;
+        }
+    }
+    setTimeout(type,100);
+}
+type();
+
+// Scroll Animation
+const elements = document.querySelectorAll(".fade");
+
+window.addEventListener("scroll", ()=>{
+    elements.forEach(el=>{
+        const pos = el.getBoundingClientRect().top;
+        if(pos < window.innerHeight - 100){
+            el.classList.add("show");
+        }
+    });
+});
+
+</script>
+
+</body>
+</html>
